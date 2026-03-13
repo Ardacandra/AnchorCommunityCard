@@ -18,7 +18,7 @@ interface CommunityCardModel {
 
 @Entry
 @Component
-struct Index {
+struct CommunityCard {
   private readonly PROFILE_STORAGE_KEY: string = 'anchorCommunityProfileV1';
   private readonly PAGE_WIDTH: string = '76%';
   private readonly PAGE_HEIGHT: string = '82%';
